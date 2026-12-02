@@ -2,7 +2,7 @@ FC:=gfortran
 INC:=`pkg-config --cflags stdlib`
 LIB:=`pkg-config --libs stdlib`
 
-programs:=main
+programs:=main main2
 
 all: ${programs}
 
