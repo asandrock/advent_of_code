@@ -3,7 +3,7 @@ FFLAGS:=-Wall
 INC:=`pkg-config --cflags stdlib`
 LIB:=`pkg-config --libs stdlib`
 
-PROGS:=main
+PROGS:=main main2
 
 all: ${PROGS}
 
